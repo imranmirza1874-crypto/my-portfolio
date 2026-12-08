@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "primary-container": "#064e3b",
+          "on-tertiary": "#53211b",
+          "on-primary-fixed": "#002117",
+          "secondary-fixed-dim": "#6bd8cb",
+          "surface-container-low": "#131b2e",
+          "on-primary-fixed-variant": "#0b513d",
+          "on-tertiary-fixed-variant": "#6e372f",
+          "secondary-fixed": "#89f5e7",
+          "surface-container-highest": "#2d3449",
+          "on-error": "#690005",
+          "on-secondary": "#003732",
+          "on-tertiary-fixed": "#380d08",
+          "secondary": "#6bd8cb",
+          "tertiary-fixed": "#ffdad5",
+          "inverse-on-surface": "#283044",
+          "on-background": "#dae2fd",
+          "outline-variant": "#404944",
+          "tertiary-container": "#6b342d",
+          "surface-variant": "#2d3449",
+          "on-secondary-fixed-variant": "#005049",
+          "primary-fixed-dim": "#95d3ba",
+          "error-container": "#93000a",
+          "surface-tint": "#95d3ba",
+          "secondary-container": "#29a195",
+          "on-error-container": "#ffdad6",
+          "error": "#ffb4ab",
+          "on-surface-variant": "#bfc9c3",
+          "inverse-primary": "#2b6954",
+          "inverse-surface": "#dae2fd",
+          "primary-fixed": "#b0f0d6",
+          "outline": "#89938d",
+          "surface": "#0b1326",
+          "on-primary-container": "#80bea6",
+          "surface-bright": "#31394d",
+          "surface-container-lowest": "#060e20",
+          "on-secondary-container": "#00302b",
+          "primary": "#95d3ba",
+          "surface-dim": "#0b1326",
+          "surface-container": "#171f33",
+          "tertiary": "#ffb4a9",
+          "surface-container-high": "#222a3d",
+          "tertiary-fixed-dim": "#ffb4a9",
+          "on-tertiary-container": "#ea9e93",
+          "background": "#0b1326",
+          "on-primary": "#003829",
+          "on-secondary-fixed": "#00201d",
+          "on-surface": "#dae2fd"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "space-lg": "1.5rem",
+          "space-xl": "3rem",
+          "space-sm": "0.5rem",
+          "gutter": "1.5rem",
+          "space-md": "1rem",
+          "margin": "2rem",
+          "space-xs": "0.25rem"
+        },
+        "fontFamily": {
+          "body-sm": [
+            "DM Sans"
+          ],
+          "headline-md": [
+            "Syne"
+          ],
+          "label-sm": [
+            "DM Sans"
+          ],
+          "display-lg": [
+            "Syne"
+          ],
+          "body-lg": [
+            "DM Sans"
+          ],
+          "headline-lg": [
+            "Syne"
+          ],
+          "headline-sm": [
+            "Syne"
+          ],
+          "label-lg": [
+            "DM Sans"
+          ],
+          "body-md": [
+            "DM Sans"
+          ],
+          "display-lg-mobile": [
+            "Syne"
+          ],
+          "headline-lg-mobile": [
+            "Syne"
+          ]
+        },
+        "fontSize": {
+          "body-sm": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-md": [
+            "28px",
+            {
+              "lineHeight": "34px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-sm": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.06em",
+              "fontWeight": "500"
+            }
+          ],
+          "display-lg": [
+            "56px",
+            {
+              "lineHeight": "60px",
+              "letterSpacing": "-0.03em",
+              "fontWeight": "700"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "0em",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg": [
+            "40px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "headline-sm": [
+            "20px",
+            {
+              "lineHeight": "26px",
+              "letterSpacing": "0em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "500"
+            }
+          ],
+          "body-md": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "letterSpacing": "0em",
+              "fontWeight": "400"
+            }
+          ],
+          "display-lg-mobile": [
+            "36px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "headline-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "32px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "700"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-primary-fixed"><header class="fixed top-0 left-0 w-full z-50 bg-surface/85 backdrop-blur-xl border-b border-outline-variant/30"><div class="h-20 max-w-[1240px] mx-auto px-margin flex items-center justify-between"><a class="flex items-center gap-space-sm group" data-path="home" href="#"><img alt="EMAN Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAeqGhXQvhNP8k6ZmHDS5gnGWGh29oYegIxqWwPrv9NJWwJ5pAM03gVUErGabltSkUFN6AA1QPbrlsFcRdc-pNtQ0Vz1-q71NCm8zrOgY6ciFsWmFys_TTRyuxea7ncQdS8beFCsOOIhjXmgkeymhMVFcA48GqVhRsIVfP4J6_XU8j8Dk3jzL9DkRS2gPdoE2pb7NG9Pz5SSNNItUweAdUJg-GjLzFeyYg9ZwMVT28F"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight group-hover:text-primary transition-colors">EMAN</span></a><nav class="hidden md:flex items-center gap-space-xs bg-surface-container-low px-space-xs py-space-xs rounded-full border border-outline-variant/40" data-active-classes="bg-primary-container text-primary-fixed font-bold shadow-[0_8px_20px_-4px_rgba(149,211,186,0.2)]"><a class="px-space-md py-space-xs rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="home" href="#">Home</a><a aria-current="page" class="px-space-md py-space-xs rounded-full font-label-lg text-label-lg transition-all bg-primary-container text-primary-fixed font-bold shadow-[0_8px_20px_-4px_rgba(149,211,186,0.2)]" data-path="portfolio" href="#">Portfolio</a><a class="px-space-md py-space-xs rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="services" href="#">Services</a><a class="px-space-md py-space-xs rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="about-me" href="#">About Me</a><a class="px-space-md py-space-xs rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-md"><div class="hidden lg:flex items-center gap-space-sm pl-space-xs pr-space-md py-space-xs rounded-full bg-surface-container-low border border-outline-variant/40"><div class="relative flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPL_uoW2nun9Ecs0--s9lvwmL6FbWkV9X0tmWdhpQwD-CClDz6KZRi1PELtAETB8zGZ1XzTEEm6xYI98PhcdntdOPJ8T0_JHK_bgC-ikj42LQYEm_vWZSXtXDrWt1tka_KY7uYUYB4kjK_06mxnvtu0vABRjqRqBA0wzpgvkA6qIW0_jkE3bglpnAm9CuQQLn8R8SMnj9oMc_eoXCEZpdMWGHn4AjGLasAazgBd7I"/><span class="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface-container-low animate-pulse"></span></div><span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase">Available Q2</span></div><a class="inline-flex items-center justify-center px-space-md py-space-xs rounded-full font-label-lg text-label-lg text-on-primary bg-primary hover:bg-primary-fixed-dim shadow-[0_8px_20px_-4px_rgba(149,211,186,0.3)] transition-all duration-300" data-path="book-a-call" href="#">Let's Talk</a></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Top Ambient Glow Decorator -->
+<div class="relative w-full max-w-[1240px] mx-auto px-margin overflow-hidden pointer-events-none -mb-32">
+<div class="w-[520px] h-[520px] rounded-full bg-primary-container/30 blur-[130px] -top-24 -left-20 absolute"></div>
+<div class="w-[420px] h-[420px] rounded-full bg-secondary-container/20 blur-[110px] top-10 right-0 absolute"></div>
+</div>
+<!-- Header & Page Intro Section -->
+<section class="relative z-10 w-full max-w-[1240px] mx-auto px-margin pt-space-xl pb-space-lg">
+<div class="flex flex-col items-center text-center max-w-3xl mx-auto">
+<!-- Eyebrow Badge -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-low border border-outline-variant/40 mb-space-md">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Web Developer (Front-End &amp; Back-End), Graphic Designer &amp; Digital Marketer</span>
+</div>
+<!-- Main Headline -->
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Featured E-Commerce &amp; <span class="text-primary">Web Projects</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-space-md max-w-2xl">Live, production-ready online stores and high-converting platforms built by EMAN.</p>
+<!-- Client Metrics Quick-Bar Inline -->
+<div class="flex flex-wrap items-center justify-center gap-space-lg mt-space-xl py-space-sm px-space-lg rounded-full bg-surface-container-low border border-outline-variant/40"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px]">verified</span><span class="font-label-lg text-label-lg text-on-surface">3 Live Production Stores</span></div><div class="w-1.5 h-1.5 rounded-full bg-outline-variant"></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px]">thumb_up</span><span class="font-label-lg text-label-lg text-on-surface">100% Client Satisfaction</span></div><div class="w-1.5 h-1.5 rounded-full bg-outline-variant"></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px]">public</span><span class="font-label-lg text-label-lg text-on-surface">UAE &amp; Global E-Commerce</span></div></div>
+</div>
+<!-- Filter Pills Switcher -->
+<div class="mt-space-xl flex items-center justify-center">
+<div class="inline-flex flex-wrap items-center justify-center gap-space-xs p-space-xs rounded-full bg-surface-container-low border border-outline-variant/40" id="categoryFilterContainer"><button class="portfolio-filter-btn px-space-md py-space-xs rounded-full font-label-lg text-label-lg transition-all bg-primary-container text-primary-fixed shadow-md" onclick="filterPortfolio('all', this)">All Projects (3)</button><button class="portfolio-filter-btn px-space-md py-space-xs rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container" onclick="filterPortfolio('shopify', this)">Shopify E-Commerce</button><button class="portfolio-filter-btn px-space-md py-space-xs rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container" onclick="filterPortfolio('wordpress', this)">WordPress / WooCommerce</button><button class="portfolio-filter-btn px-space-md py-space-xs rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container" onclick="filterPortfolio('frontend', this)">Custom Front-End</button></div>
+</div>
+</section>
+<!-- Main Case Studies Grid Section -->
+<section class="w-full max-w-[1240px] mx-auto px-margin py-space-md">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter" id="portfolioGrid"><!-- Project 1: Farada UAE --><article class="case-study-card md:col-span-12 group rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/40 text-on-surface shadow-xl transition-all duration-300 hover:border-primary/50" data-category="shopify frontend"><div class="grid grid-cols-1 lg:grid-cols-12 min-h-[440px]"><div class="lg:col-span-6 p-space-xl flex flex-col justify-between"><div class="flex flex-col gap-space-sm"><div class="flex flex-wrap items-center gap-space-xs"><span class="px-space-sm py-space-xs rounded-full bg-primary-container/60 font-label-sm text-label-sm uppercase text-secondary-fixed">Shopify / Liquid</span><span class="px-space-sm py-space-xs rounded-full bg-primary-container/60 font-label-sm text-label-sm uppercase text-secondary-fixed">Luxury Retail</span><span class="px-space-sm py-space-xs rounded-full bg-primary-container/60 font-label-sm text-label-sm uppercase text-secondary-fixed">UAE Market</span><span class="px-space-sm py-space-xs rounded-full bg-primary-container/60 font-label-sm text-label-sm uppercase text-secondary-fixed">Conversion Optimization</span></div><h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-space-xs"><a class="hover:text-primary transition-colors" href="https://farada.ae/" rel="noopener noreferrer" target="_blank">Farada UAE – Luxury Footwear &amp; Accessories</a></h2><p class="font-body-md text-body-md text-on-surface-variant">Luxury Footwear &amp; Accessories E-Commerce Store. Engineered high-converting bespoke theme layouts, smooth product catalog filtering, mobile-first checkout optimization, and luxury brand visual appeal.</p></div><div class="pt-space-md"><div class="grid grid-cols-2 gap-space-md p-space-md rounded-lg bg-surface-container border border-outline-variant/30 mb-space-lg"><div><div class="font-headline-md text-headline-md text-secondary-fixed">Live Store</div><div class="font-body-sm text-body-sm text-on-surface-variant">Active in UAE &amp; GCC</div></div><div><div class="flex items-center gap-space-xs font-headline-md text-headline-md text-secondary-fixed">99.9%<span class="material-symbols-outlined text-[20px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span></div><div class="font-body-sm text-body-sm text-on-surface-variant">Uptime &amp; Speed Optimized</div></div></div><div class="flex flex-wrap items-center gap-space-md"><a class="inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-full font-label-lg text-label-lg text-on-primary bg-primary hover:bg-primary-fixed-dim shadow-[0_8px_20px_-4px_rgba(149,211,186,0.3)] transition-all" href="https://farada.ae/" rel="noopener noreferrer" target="_blank"><span>View Live Store ↗</span></a><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">https://farada.ae/</span></div></div></div><div class="lg:col-span-6 relative bg-gradient-to-tr from-surface-container-lowest via-primary-container/20 to-secondary-container/20 p-space-lg flex items-center justify-center overflow-hidden"><div class="relative w-full h-[320px] lg:h-full min-h-[300px] rounded-lg overflow-hidden shadow-2xl flex items-center justify-center bg-surface-container"><img alt="Farada UAE Luxury Footwear &amp; Accessories Storefront Showcase" class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFU92p5N710J26sE2fU_82oT4M0x8W62Gg_8A1e_Zc95U3a2B7n5yE3vI-X2xK0R2VpP6S=w1200"/><div class="absolute bottom-4 left-4 p-space-sm pr-space-md rounded-full bg-surface-container-lowest/90 backdrop-blur-md border border-outline-variant/40 shadow-lg flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-primary-fixed"><span class="material-symbols-outlined text-[18px]">shopping_bag</span></div><div class="text-left"><div class="font-label-sm text-label-sm text-on-surface-variant uppercase">Luxury Footwear &amp; Leather</div><div class="font-label-lg text-label-lg text-on-surface">farada.ae</div></div></div></div></div></div></article><!-- Project 2: Sole Therapy UAE --><article class="case-study-card md:col-span-6 group rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/40 shadow-sm hover:border-primary/50 transition-all duration-300 flex flex-col justify-between" data-category="shopify frontend"><div class="p-space-lg"><div class="flex flex-wrap items-center gap-space-xs mb-space-sm"><span class="px-space-sm py-space-xs rounded-full bg-surface-container font-label-sm text-label-sm uppercase text-primary">E-Commerce UX</span><span class="px-space-sm py-space-xs rounded-full bg-surface-container font-label-sm text-label-sm uppercase text-on-surface-variant">Front-End Dev</span><span class="px-space-sm py-space-xs rounded-full bg-surface-container font-label-sm text-label-sm uppercase text-on-surface-variant">Mobile-First</span><span class="px-space-sm py-space-xs rounded-full bg-surface-container font-label-sm text-label-sm uppercase text-on-surface-variant">Lifestyle Brand</span></div><h3 class="font-headline-md text-headline-md text-on-surface tracking-tight"><a class="hover:text-primary transition-colors" href="https://soletherapy.ae/" rel="noopener noreferrer" target="_blank">Sole Therapy UAE – Modern Footwear &amp; Lifestyle</a></h3><p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Modern Footwear &amp; Lifestyle Online Store. Built with clean responsive architecture, lightning-fast product loading, seamless cart flow, and optimized user journeys.</p></div><div class="px-space-lg flex-1"><div class="relative w-full h-56 rounded-lg overflow-hidden bg-surface-container shadow-inner"><img alt="Sole Therapy UAE Store Showcase" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBajSCdKpRiu7-ubMWfITHIVtvkura8wKdIVmYVFBqLSuPU9TgeiyChKAXZU9RTSZ2mKn88fcx_v4gIZ95ZEAymQq9-SRHql8-hU5RqCV0PpFXIEgDqluurNTRQZ9T3aGXSooXYZ7up-m28fDVSE9GqTo1RHgOIYhyWC3tUKscRioVYnBsO_D8-6_GTvv6Gy_R2eWBitld6vXkFlR0OghJBv9JRisuDKPpq6UiZVb4"/><div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md border border-outline-variant/40 px-space-md py-space-xs rounded-full shadow-md flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[18px]">storefront</span><span class="font-label-lg text-label-lg text-on-surface">soletherapy.ae</span></div></div></div><div class="p-space-lg flex items-center justify-between mt-space-sm"><span class="font-body-sm text-body-sm text-on-surface-variant">UAE E-Commerce</span><a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-primary hover:text-primary-fixed-dim transition-colors" href="https://soletherapy.ae/" rel="noopener noreferrer" target="_blank"><span>View Live Store ↗</span><span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span></a></div></article><!-- Project 3: Aetrex UAE --><article class="case-study-card md:col-span-6 group rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/40 shadow-sm hover:border-primary/50 transition-all duration-300 flex flex-col justify-between" data-category="wordpress shopify"><div class="p-space-lg"><div class="flex flex-wrap items-center gap-space-xs mb-space-sm"><span class="px-space-sm py-space-xs rounded-full bg-surface-container font-label-sm text-label-sm uppercase text-primary">E-Commerce Architecture</span><span class="px-space-sm py-space-xs rounded-full bg-surface-container font-label-sm text-label-sm uppercase text-on-surface-variant">Custom Store Setup</span><span class="px-space-sm py-space-xs rounded-full bg-surface-container font-label-sm text-label-sm uppercase text-on-surface-variant">Speed &amp; Performance</span></div><h3 class="font-headline-md text-headline-md text-on-surface tracking-tight"><a class="hover:text-primary transition-colors" href="https://aetrex.ae/" rel="noopener noreferrer" target="_blank">Aetrex UAE – Orthopedic &amp; Comfort Footwear</a></h3><p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Orthopedic &amp; Comfort Footwear E-Commerce Website. Configured rich ergonomic product features, interactive sizing guides, dynamic search, and custom conversion funnels.</p></div><div class="px-space-lg flex-1"><div class="relative w-full h-56 rounded-lg overflow-hidden bg-surface-container shadow-inner"><img alt="Aetrex UAE Orthopedic Footwear Platform" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqQ9TGk-_qAEqjQpgM3WcxJhZ-w3S1gB5bi54xQii3WL3dImA6Cnr4_zWRcQGKXJmxtmrB-HDf4kXMi5Bn7E0xOn8cns3HHtW8EyCvvy8ooYvEDf0t8bR0SCLngo0cSrGPygN4uPhWQ5GRuT7KL93aRwcFYVhEDv9XE-HWL2Za0Lu1CcQoKakH2Eiqmy5kQh4Sr1XGVS1l75nSWNO3EZ8kgy7q2wew00fB5FZMrqU"/><div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md border border-outline-variant/40 px-space-md py-space-xs rounded-full shadow-md flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[18px]">verified</span><span class="font-label-lg text-label-lg text-on-surface">aetrex.ae</span></div></div></div><div class="p-space-lg flex items-center justify-between mt-space-sm"><span class="font-body-sm text-body-sm text-on-surface-variant">Health &amp; Footwear</span><a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-primary hover:text-primary-fixed-dim transition-colors" href="https://aetrex.ae/" rel="noopener noreferrer" target="_blank"><span>View Live Store ↗</span><span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span></a></div></article></div>
+</section>
+<!-- Client Impact & Performance Banner Section -->
+<section class="w-full max-w-[1240px] mx-auto px-margin py-space-xl">
+<div class="rounded-xl bg-surface-container border border-outline-variant/40 text-on-surface p-space-xl shadow-xl relative overflow-hidden">
+<!-- Ambient Glow in dark banner -->
+<div class="w-96 h-96 rounded-full bg-primary-container/40 blur-[100px] absolute -right-20 -bottom-20 pointer-events-none"></div>
+<div class="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-xl">
+<div class="max-w-xl">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-primary-container/60 font-label-sm text-label-sm uppercase text-secondary-fixed mb-space-sm">
+<span class="material-symbols-outlined text-[14px]">insights</span>
+            Proven Performance
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Design Built for Growth, Not Just Dribbble Likes
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+            Every screen is backed by quantitative behavioral metrics, usability tests, and direct alignment with key revenue conversion indicators.
+          </p>
+</div>
+<!-- 4-Stat Strip Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-lg w-full lg:w-auto"><div class="flex flex-col"><span class="font-display-lg text-display-lg leading-none text-secondary-fixed">3+</span><span class="font-label-sm text-label-sm uppercase text-on-surface-variant mt-space-xs">Live UAE Flagships</span></div><div class="flex flex-col"><span class="font-display-lg text-display-lg leading-none text-secondary-fixed">100%</span><span class="font-label-sm text-label-sm uppercase text-on-surface-variant mt-space-xs">Responsive &amp; Clean Code</span></div><div class="flex flex-col"><span class="font-display-lg text-display-lg leading-none text-secondary-fixed">99.9%</span><span class="font-label-sm text-label-sm uppercase text-on-surface-variant mt-space-xs">Store Uptime</span></div><div class="flex flex-col"><span class="font-display-lg text-display-lg leading-none text-secondary-fixed">1-2w</span><span class="font-label-sm text-label-sm uppercase text-on-surface-variant mt-space-xs">Average Turnaround</span></div></div>
+</div>
+</div>
+</section>
+<!-- Interactive Project Consultation CTA Banner -->
+<section class="w-full max-w-[1240px] mx-auto px-margin pb-space-xl">
+<div class="rounded-xl bg-surface-container-low border border-outline-variant/40 p-space-xl shadow-sm flex flex-col md:flex-row items-center justify-between gap-space-lg">
+<div class="max-w-2xl">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Need Bespoke Execution?</span>
+<h3 class="font-headline-md text-headline-md text-on-surface tracking-tight mt-space-xs">Have an e-commerce store idea or need high-converting web development?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Let’s discuss your Shopify, WordPress, or custom web development project with EMAN.</p>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-space-sm w-full md:w-auto">
+<a class="w-full sm:w-auto inline-flex items-center justify-center px-space-lg py-space-md rounded-full font-label-lg text-label-lg text-on-primary bg-primary hover:bg-primary-fixed-dim shadow-[0_8px_20px_-4px_rgba(149,211,186,0.3)] transition-all" href="#">
+          Book Intro Strategy Call
+        </a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center px-space-lg py-space-md rounded-full font-label-lg text-label-lg text-on-surface bg-surface-container hover:bg-surface-container-high border border-outline-variant/40 transition-all" data-path="contact" href="#">Discuss Your Project</a>
+</div>
+</div>
+</section>
+<!-- Client-side Interactive Filter Script -->
+<script>
+    function filterPortfolio(category, clickedBtn) {
+      // 1. Update filter pill active styling
+      const buttons = document.querySelectorAll('.portfolio-filter-btn');
+      buttons.forEach(btn => {
+        btn.classList.remove('bg-primary-container', 'text-primary-fixed', 'shadow-md');
+        btn.classList.add('text-on-surface-variant');
+      });
+      clickedBtn.classList.remove('text-on-surface-variant');
+      clickedBtn.classList.add('bg-primary-container', 'text-primary-fixed', 'shadow-md');
+
+      // 2. Filter Grid Cards
+      const cards = document.querySelectorAll('.case-study-card');
+      cards.forEach(card => {
+        const itemCategories = card.getAttribute('data-category') || '';
+        if (category === 'all' || itemCategories.includes(category)) {
+          card.style.display = '';
+          card.classList.add('animate-fadeIn');
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/30 mt-space-xl"><div class="max-w-[1240px] mx-auto px-margin pt-space-xl pb-space-lg"><div class="mb-space-xl p-space-xl rounded-xl bg-gradient-to-br from-surface-container-low via-surface-container to-primary-container/40 border border-outline-variant/40 flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="max-w-xl text-center md:text-left"><div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container text-primary font-label-sm text-label-sm uppercase tracking-wider mb-space-sm border border-outline-variant/40"><span class="w-2 h-2 rounded-full bg-primary"></span>Collaboration Open</div><h3 class="font-headline-md text-headline-md text-on-surface">Ready to build or scale your online store?</h3><p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Crafting high-converting Shopify, WordPress, and front-end solutions.</p></div><div class="flex flex-col sm:flex-row gap-space-sm"><a class="inline-flex items-center justify-center px-space-lg py-space-md rounded-full font-label-lg text-label-lg text-on-primary bg-primary hover:bg-primary-fixed-dim shadow-[0_8px_20px_-4px_rgba(149,211,186,0.3)] transition-all duration-300" data-path="book-a-call" href="#">Let's Work Together</a></div></div><div class="grid grid-cols-1 md:grid-cols-12 gap-gutter pb-space-lg"><div class="md:col-span-6 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="EMAN Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAeqGhXQvhNP8k6ZmHDS5gnGWGh29oYegIxqWwPrv9NJWwJ5pAM03gVUErGabltSkUFN6AA1QPbrlsFcRdc-pNtQ0Vz1-q71NCm8zrOgY6ciFsWmFys_TTRyuxea7ncQdS8beFCsOOIhjXmgkeymhMVFcA48GqVhRsIVfP4J6_XU8j8Dk3jzL9DkRS2gPdoE2pb7NG9Pz5SSNNItUweAdUJg-GjLzFeyYg9ZwMVT28F"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">EMAN</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Web Developer (Front-End &amp; Back-End), Graphic Designer &amp; Digital Marketer crafting high-converting Shopify stores, WordPress solutions, and custom front-end applications.</p><div class="flex items-center gap-space-sm pt-space-xs"><a aria-label="Dribbble" class="w-10 h-10 rounded-full bg-surface-container-low border border-outline-variant/40 flex items-center justify-center text-on-surface-variant hover:bg-primary-container hover:text-primary-fixed transition-all" href="#"><span class="material-symbols-outlined text-[18px]">sports_basketball</span></a><a aria-label="Behance" class="w-10 h-10 rounded-full bg-surface-container-low border border-outline-variant/40 flex items-center justify-center text-on-surface-variant hover:bg-primary-container hover:text-primary-fixed transition-all" href="#"><span class="material-symbols-outlined text-[18px]">palette</span></a><a aria-label="LinkedIn" class="w-10 h-10 rounded-full bg-surface-container-low border border-outline-variant/40 flex items-center justify-center text-on-surface-variant hover:bg-primary-container hover:text-primary-fixed transition-all" href="#"><span class="material-symbols-outlined text-[18px]">work</span></a><a aria-label="X Platform" class="w-10 h-10 rounded-full bg-surface-container-low border border-outline-variant/40 flex items-center justify-center text-on-surface-variant hover:bg-primary-container hover:text-primary-fixed transition-all" href="#"><span class="material-symbols-outlined text-[18px]">alternate_email</span></a><a aria-label="GitHub" class="w-10 h-10 rounded-full bg-surface-container-low border border-outline-variant/40 flex items-center justify-center text-on-surface-variant hover:bg-primary-container hover:text-primary-fixed transition-all" href="#"><span class="material-symbols-outlined text-[18px]">code</span></a></div></div><div class="md:col-span-3 flex flex-col gap-space-sm"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface">Navigation</span><nav class="flex flex-col gap-space-xs font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="home" href="#">Home</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="portfolio" href="#">Portfolio / Work</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="services" href="#">Design Services</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="about-me" href="#">About Me</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="contact" href="#">Contact</a></nav></div><div class="md:col-span-3 flex flex-col gap-space-sm"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface">Direct Inquiries</span><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><a class="flex items-center gap-space-xs hover:text-primary transition-colors" href="mailto:aimanmirza485@gmail.com"><span class="material-symbols-outlined text-[16px] text-primary">mail</span>aimanmirza485@gmail.com</a><a class="flex items-center gap-space-xs hover:text-primary transition-colors" href="https://wa.me/923286021856" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px] text-primary">chat</span>WhatsApp: +92 328 6021856</a><span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span>Multan, Pakistan</span></div></div></div><div class="pt-space-md border-t border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between gap-space-sm"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2026 Eman. All rights reserved.</p><p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-space-xs">Engineered with precision &amp; digital craft.</p></div></div></footer>
+</body></html>
